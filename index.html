@@ -1,0 +1,200 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Waiter AI</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Keep the line breaks sent by the backend (lists, sections) -->
+    <style>
+        .message {
+            white-space: pre-wrap;      /* respect new lines and blank lines */
+            overflow-wrap: anywhere;    /* long links never overflow the bubble */
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div>
+            <h2>Voice Waiter <span>AI</span></h2>
+            <p>Smart Restaurant Assistant</p>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            AI Assistant Online
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome">
+
+            <h1>Welcome to Our Restaurant</h1>
+
+            <p>I'm your virtual waiter. How can I help you?</p>
+
+        </section>
+
+
+        <!-- CHAT SECTION -->
+        <section class="chat-box">
+
+            <!-- CHAT HEADER -->
+            <div class="chat-header">
+
+                <div>
+                    <h2>AI Conversation</h2>
+                    <p>Chat with your virtual waiter</p>
+                </div>
+
+                <span class="chat-online">● Online</span>
+
+            </div>
+
+
+            <!-- CHAT HISTORY -->
+            <div id="chat-messages">
+
+                <div class="message waiter-message">
+                    Hello! What would you like to order?
+                </div>
+
+            </div>
+
+
+            <!-- MODE SWITCH -->
+            <div class="mode-switch">
+
+                <button
+                    class="mode-button active"
+                    id="voice-mode-button"
+                    type="button">
+
+                    🎤 Voice
+
+                </button>
+
+                <button
+                    class="mode-button"
+                    id="text-mode-button"
+                    type="button">
+
+                    💬 Text
+
+                </button>
+
+            </div>
+
+
+            <!-- VOICE VISUALIZER -->
+            <div class="sound-visualizer" id="sound-visualizer">
+
+                <div class="visualizer-circle">
+
+                    <div class="inner-circle">
+                        <span>♫</span>
+                    </div>
+
+                </div>
+
+
+                <div class="sound-bars">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <p id="visualizer-status">
+                    Ready to listen
+                </p>
+
+            </div>
+
+
+            <!-- VOICE CONTROLS -->
+            <div class="voice-controls" id="voice-panel">
+
+                <button class="mic-button" type="button">
+                    🎤 Tap to Speak
+                </button>
+
+            </div>
+
+
+            <!-- TEXT CONTROLS -->
+            <div class="text-controls" id="text-panel">
+
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Type your order here..."
+                >
+
+                <button
+                    id="location-button"
+                    type="button"
+                    title="Share my current location"
+                    aria-label="Share my current location">
+                    📍 Share Location
+                </button>
+
+                <button id="send-button" type="button">
+                    Send ➤
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SECTION -->
+        <section class="order-box">
+
+            <h2>🛒 Your Order</h2>
+
+            <div id="order-details">
+                <p>No items added yet.</p>
+            </div>
+
+            <div class="total-section">
+
+                <h3>Total</h3>
+
+                <h3>
+                    <span id="total-price">0.00</span> EGP
+                </h3>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
